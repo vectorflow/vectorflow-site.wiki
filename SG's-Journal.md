@@ -1,2 +1,8 @@
 ### 12-Sep-2018
-`document.getElementsById("h3")`
+My Objectives for the day:
+
+Tasks Performed :
+
+My learning outcomes:
+
+
